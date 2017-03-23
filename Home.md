@@ -1,3 +1,7 @@
+Student WireFrame:
+1.https://www.gliffy.com/go/share/s0pq1au7jpldf43i9bb6
+2.https://www.gliffy.com/go/share/s84qdwf7p7q9kx1oc0n3
+
 Faculty wireframe:
 https://www.gliffy.com/go/share/se2ibbwfldjoxaubwm4y
 
